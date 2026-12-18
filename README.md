@@ -27,5 +27,5 @@ fastboot -w
 ```
 =======
 # new-phone-os-powered-by-android-
-oh if you want you can do dualbooting with linux or windows or macos because  thers the versione of phones and the computers so  file format .img and file format .iso
+oh if you want you can do dualbooting with linux or windows or macos because  thers the versione of phones and the computers so  file format .img and file format .iso oh and visit please the release because ther wher is the iso and img ok.
 >>>>>>> 9537aaa20f5c3ad7965eaf2d4531ed6c1e9e7f41
