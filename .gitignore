@@ -6,3 +6,5 @@ qemu_test/
 *.img
 *.iso
 *.xz
+*.iso
+*.img
