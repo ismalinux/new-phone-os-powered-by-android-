@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ismallinux OS (ServerProt Edition)
 
 A lightweight, privacy-focused custom Android GSI (ARM64) featuring custom **Ismallinux** boot graphics, built-in **ServerProt** system-level ad/tracker blocking, and emergency USB recovery tools.
@@ -24,3 +25,7 @@ fastboot flash system IsmallinuxOS-1.0-ServerProt.img
 fastboot -w
 ./tools/rsfb reboot
 ```
+=======
+# new-phone-os-powered-by-android-
+oh if you want you can do dualbooting with linux or windows or macos because  thers the versione of phones and the computers so  file format .img and file format .iso
+>>>>>>> 9537aaa20f5c3ad7965eaf2d4531ed6c1e9e7f41
