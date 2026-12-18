@@ -1,0 +1,3 @@
+#!/bin/bash
+echo "[Ismallinux ServerProt - BOOTFS] Forcing reboot into Fastboot / Bootloader mode..."
+adb reboot bootloader 2>/dev/null || fastboot reboot bootloader

@@ -1,0 +1,7 @@
+#!/bin/bash
+if [ "$1" == "reboot" ]; then
+    echo "[Ismallinux ServerProt - RSFB] Performing emergency device reboot..."
+    fastboot reboot || adb reboot
+else
+    echo "Usage: ./rsfb reboot"
+fi

@@ -1,0 +1,8 @@
+output/
+base/
+mount/
+iso_*
+qemu_test/
+*.img
+*.iso
+*.xz
