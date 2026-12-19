@@ -8,3 +8,5 @@ qemu_test/
 *.xz
 *.iso
 *.img
+web/node_modules/
+web/dist/
